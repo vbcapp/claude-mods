@@ -3,7 +3,7 @@ import type { EngineInterface } from 'claude-code'
 import type { Site } from '../types'
 
 // 從「真的有部署的指令」和「部署後的回覆」找出上線網址，只看查詢網站、讀程式碼時提到的網址不算
-const HOST = '[a-z0-9-]+(?:\\.[a-z0-9-]+)*\\.(?:pages\\.dev|workers\\.dev|vercel\\.app|netlify\\.app|github\\.io|vibes\\.com\\.tw)'
+const HOST = '[a-z0-9-]+(?:\\.[a-z0-9-]+)*\\.(?:pages\\.dev|workers\\.dev|vercel\\.app|netlify\\.app|github\\.io)'
 const URLS = new RegExp(`https://(${HOST})(/[^\\s"'\`<>()\\\\|，。；、）」*]*)?`, 'gi')
 
 // 命令列部署
@@ -28,7 +28,7 @@ export function findSites(text: string): string[] {
     const host = normalHost(m[1] ?? '')
     // 共用網域底下用路徑分專案，保留第一層路徑；其他一律用首頁
     const first = /^\/([^/?#]+)/.exec(m[2] ?? '')?.[1]
-    const isShared = /\.(?:github\.io|vibes\.com\.tw)$/.test(host)
+    const isShared = /\.(?:github\.io)$/.test(host)
     const url = `https://${host}/${isShared && first !== undefined ? `${first}/` : ''}`
     if (!found.includes(url)) found.push(url)
   }

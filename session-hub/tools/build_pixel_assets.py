@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# 把 LimeZu Modern Interiors（本人付費素材，授權：可改可用、不可散布素材本身、需標註作者）
+# 把 LimeZu Modern Interiors（付費素材，授權：可改可用、不可散布素材本身、需標註作者）
 # 裁成像素辦公室要用的小圖，寫進 hooks/pixel-assets.ts（只在本機 mod 用，不可放進公開 repo）
 # 桌面版的 Svg 不准夾帶圖片（<image> 會整張被拒），所以全部轉成純向量：每排同色像素＝一條 1px 線
 import json, os, sys
@@ -142,7 +142,7 @@ def main():
     total = sum(len(f['svg']) for f in furn.values())
     with open(OUT, 'w') as f:
         f.write('// 自動產生（tools/build_pixel_assets.py），不要手改。\n')
-        f.write('// 素材：LimeZu「Modern Interiors」（limezu.itch.io），本人付費授權，僅本機自用，不可散布。\n')
+        f.write('// 素材：LimeZu「Modern Interiors」（limezu.itch.io），付費授權，不可散布。\n')
         f.write(f'export const CELL = {{ w: 48, h: {96 - TOP} }}\n')
         f.write(f'export const OUTFITS = {json.dumps(OUTFITS)}\n')
         f.write(f'export const HAIRS = {json.dumps(HAIRS)}\n')

@@ -1,7 +1,7 @@
 {
   "name": "copy-path",
   "version": "0.11.0",
-  "description": "「本對話產生之檔案總覽面板」：列出 Claude 在本對話部署上線的網站與產生的檔案，每個都能一鍵開啟、複製（由面板列打開）",
+  "description": "「本對話產生之檔案總覽面板」：列出 Claude 在本對話產生的檔案、上線的網站和出現過的網址，一鍵複製（用 /files 打開）",
   "types": "./types/index.d.ts",
   "author": {
     "name": "vbcapp",

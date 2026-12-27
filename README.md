@@ -23,6 +23,8 @@ Claude mods 系列（個人製作，非 Anthropic 官方）。讓 Claude Code �
 /plugin install copy-path@claude-mods
 ```
 
+裝好後輸入 `/reload-plugins`（或開新對話）才會生效，再輸入各 mod 的指令確認面板打得開。
+
 也可以直接跟你的 Claude 說：「幫我從 vbcapp/claude-mods 安裝 session-hub」。
 
 需求：macOS、Claude Code 桌面版（在 2.1.358 實測安裝成功）。各 mod 的額外需求寫在各自的說明裡。

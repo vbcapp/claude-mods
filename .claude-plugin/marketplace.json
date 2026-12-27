@@ -1,9 +1,23 @@
 {
   "name": "claude-mods",
-  "owner": { "name": "vbcapp" },
-  "metadata": { "description": "Claude mods 系列（個人製作，非 Anthropic 官方）：讓 Claude Code 桌面版更好用的面板 mod" },
+  "owner": {
+    "name": "vbcapp"
+  },
+  "metadata": {
+    "description": "Claude mods 系列（個人製作，非 Anthropic 官方）：讓 Claude Code 桌面版更好用的面板 mod"
+  },
   "plugins": [
-    { "name": "copy-path", "source": "./copy-path", "description": "本對話產生之檔案總覽面板：列出這個對話產生的檔案與上線網站，一鍵複製路徑或網址" },
-    { "name": "session-hub", "source": "./session-hub", "description": "多窗口總控面板：一個面板看所有 Claude 窗口在做什麼、誰在等你，還能代送指令" }
+    {
+      "name": "copy-path",
+      "source": "./copy-path",
+      "description": "「本對話產生之檔案總覽面板」：列出 Claude 在本對話產生的檔案、上線的網站和出現過的網址，一鍵複製（用 /files 打開）",
+      "version": "0.11.0"
+    },
+    {
+      "name": "session-hub",
+      "source": "./session-hub",
+      "description": "多窗口總控面板：六工位、20種可切換辦公室風格，真實窗口狀態每10秒同步，保留開啟、送出與收起操作。",
+      "version": "0.8.5"
+    }
   ]
 }

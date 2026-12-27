@@ -13,7 +13,7 @@ const PANE_TITLE = '多窗口總控面板'
 // 桌面版自己提供的「窗口管理」工具
 const SERVER = 'ccd_session_mgmt'
 const MAX_WINS = 20
-// 每 10 秒向桌面版問一次各窗口狀態（只讀本機，不花 token；本人 12/13 指定 10 秒）
+// 每 10 秒向桌面版問一次各窗口狀態（只讀本機，不花 token）
 const POLL_MS = 10_000
 // 「剛停下」標記留多久
 const FRESH_MS = 60 * 60 * 1000
