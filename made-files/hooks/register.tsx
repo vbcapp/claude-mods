@@ -10,25 +10,25 @@ import type { Link, Site } from '../types'
 
 // 記下這個對話裡產生過的檔案，最多 500 筆
 const MAX_FILES = 500
-const recentFiles = atom({ plugin: 'copy-path', key: 'recentFiles' } as const, [])
-const seenAt = atom({ plugin: 'copy-path', key: 'seenAt' } as const, {})
-const sites = atom({ plugin: 'copy-path', key: 'sites' } as const, [])
-const hasDeployed = atom({ plugin: 'copy-path', key: 'hasDeployed' } as const, false)
-const links = atom({ plugin: 'copy-path', key: 'links' } as const, [])
+const recentFiles = atom({ plugin: 'made-files', key: 'recentFiles' } as const, [])
+const seenAt = atom({ plugin: 'made-files', key: 'seenAt' } as const, {})
+const sites = atom({ plugin: 'made-files', key: 'sites' } as const, [])
+const hasDeployed = atom({ plugin: 'made-files', key: 'hasDeployed' } as const, false)
+const links = atom({ plugin: 'made-files', key: 'links' } as const, [])
 // 倒回或分支之前的對話裡出現過的超連結
-const pastLinks = atom({ plugin: 'copy-path', key: 'pastLinks' } as const, [])
-const view = atom({ plugin: 'copy-path', key: 'view' } as const, 'files')
-const query = atom({ plugin: 'copy-path', key: 'query' } as const, '')
-const copiedPath = atom({ plugin: 'copy-path', key: 'copiedPath' } as const, null)
-const conversationKey = atom({ plugin: 'copy-path', key: 'conversationKey' } as const, null)
-const isLoaded = atom({ plugin: 'copy-path', key: 'isLoaded' } as const, false)
-const isInherited = atom({ plugin: 'copy-path', key: 'isInherited' } as const, false)
+const pastLinks = atom({ plugin: 'made-files', key: 'pastLinks' } as const, [])
+const view = atom({ plugin: 'made-files', key: 'view' } as const, 'files')
+const query = atom({ plugin: 'made-files', key: 'query' } as const, '')
+const copiedPath = atom({ plugin: 'made-files', key: 'copiedPath' } as const, null)
+const conversationKey = atom({ plugin: 'made-files', key: 'conversationKey' } as const, null)
+const isLoaded = atom({ plugin: 'made-files', key: 'isLoaded' } as const, false)
+const isInherited = atom({ plugin: 'made-files', key: 'isInherited' } as const, false)
 // 預設收起程式檔；使用者的選擇存在 $.store 的 pref:hiddenKinds，跨對話沿用
 const DEFAULT_HIDDEN = ['code']
-const hiddenKinds = atom({ plugin: 'copy-path', key: 'hiddenKinds' } as const, DEFAULT_HIDDEN)
+const hiddenKinds = atom({ plugin: 'made-files', key: 'hiddenKinds' } as const, DEFAULT_HIDDEN)
 // 一次畫太多卡片會卡，先畫 60 張，按「再顯示」才多畫
 const SHOW_STEP = 60
-const showCount = atom({ plugin: 'copy-path', key: 'showCount' } as const, SHOW_STEP)
+const showCount = atom({ plugin: 'made-files', key: 'showCount' } as const, SHOW_STEP)
 const PREF_HIDDEN = 'pref:hiddenKinds'
 const SEARCH_FROM = 5
 const PANE = 'made-files'

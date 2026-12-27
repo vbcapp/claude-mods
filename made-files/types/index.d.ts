@@ -8,7 +8,7 @@ export type Link = { url: string; title: string }
 
 declare module 'claude-code' {
   interface PluginState {
-    'copy-path': {
+    'made-files': {
       recentFiles: RecentFiles
       // 每個檔案最後一次被 Claude 產生或修改的時間（毫秒）
       seenAt: SeenAt

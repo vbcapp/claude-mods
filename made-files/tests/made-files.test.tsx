@@ -25,7 +25,7 @@ function withDisk(on: On, disk = new Map<string, unknown>(), ran: string[][] = [
 }
 
 const PANE = {
-  plugin: 'copy-path',
+  plugin: 'made-files',
   component: 'Pane',
   requestId: 'made-files',
   props: {

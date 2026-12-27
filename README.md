@@ -4,7 +4,7 @@ Claude mods 系列（個人製作，非 Anthropic 官方）。讓 Claude Code �
 
 | mod | 中文名稱 | 一句話 | 指令 |
 |---|---|---|---|
-| [copy-path](copy-path/) | 本對話產生之檔案總覽面板 | 列出這個對話產生的檔案、上線的網站和出現過的網址，一鍵複製 | `/files`、`/copy-path` |
+| [made-files](made-files/) | 本對話產生之檔案總覽面板 | 列出這個對話產生的檔案、上線的網站和出現過的網址，一鍵複製 | `/files`、`/copy-path` |
 | [session-hub](session-hub/) | 多窗口總控面板 | 一個面板看所有 Claude 窗口在做什麼、誰在等你，還能代送指令 | `/hub` |
 
 ## 安裝
@@ -20,7 +20,7 @@ Claude mods 系列（個人製作，非 Anthropic 官方）。讓 Claude Code �
 ```
 
 ```text
-/plugin install copy-path@claude-mods
+/plugin install made-files@claude-mods
 ```
 
 裝好後輸入 `/reload-plugins`（或開新對話）才會生效，再輸入各 mod 的指令確認面板打得開。

@@ -1,4 +1,4 @@
-# copy-path｜本對話產生之檔案總覽面板
+# made-files｜本對話產生之檔案總覽面板
 
 Claude mods 系列（個人製作，非 Anthropic 官方）。Claude Code mod：把 Claude 在這個對話產生或修改的檔案列在旁邊面板，一鍵複製路徑、開啟、在 Finder 顯示；也列出這個對話部署上線的網站，以及訊息裡出現過的網址。
 
@@ -17,6 +17,8 @@ Write／Edit／傳給你的檔案，以及用指令寫出的檔案都會記下�
 - 依類型篩選；程式檔預設收起
 - 指令：`/files` 開面板、`/copy-path` 複製最新一個
 
+> 2026-12-28 起改名：原本叫 copy-path（最早只有「複製路徑」功能），現在叫 made-files。指令 `/files`、`/copy-path` 不變。
+
 ## 3. 已上線網站、超連結
 - 最上面列出這個對話部署上線的網站（用 wrangler／vercel／netlify 指令部署的），可打開、複製網址、移出清單。只認得 pages.dev、workers.dev、vercel.app、netlify.app、github.io 網址，自訂網域和推 GitHub 後自動部署的網站不會自動列入。網站名稱會連到該網站抓網頁標題。
 - 「超連結」頁列出你和 Claude 訊息裡出現過的網址。
@@ -29,7 +31,7 @@ Write／Edit／傳給你的檔案，以及用指令寫出的檔案都會記下�
 ```
 
 ```text
-/plugin install copy-path@claude-mods
+/plugin install made-files@claude-mods
 ```
 
 裝好後輸入 `/reload-plugins`（或開新對話），再輸入 `/files` 確認面板打得開。
