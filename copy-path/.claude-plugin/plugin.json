@@ -1,0 +1,12 @@
+{
+  "name": "copy-path",
+  "version": "0.11.0",
+  "description": "「本對話產生之檔案總覽面板」：列出 Claude 在本對話部署上線的網站與產生的檔案，每個都能一鍵開啟、複製（由面板列打開）",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "vbcapp",
+    "url": "https://github.com/vbcapp"
+  },
+  "homepage": "https://github.com/vbcapp/claude-mods/tree/main/copy-path",
+  "license": "MIT"
+}

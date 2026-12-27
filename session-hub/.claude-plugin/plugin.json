@@ -1,0 +1,12 @@
+{
+  "name": "session-hub",
+  "version": "0.8.5",
+  "description": "多窗口總控面板：六工位、20種可切換辦公室風格，真實窗口狀態每10秒同步，保留開啟、送出與收起操作。",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "vbcapp",
+    "url": "https://github.com/vbcapp"
+  },
+  "homepage": "https://github.com/vbcapp/claude-mods/tree/main/session-hub",
+  "license": "MIT"
+}
